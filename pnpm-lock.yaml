@@ -196,7 +196,7 @@ importers:
         version: 26.6.11
       drizzle-orm:
         specifier: 1.0.0-rc.6
-        version: 1.0.0-rc.6(postgres@4.1.1)
+        version: 1.0.0-rc.6(postgres@4.2.0)
       lefthook:
         specifier: ^2.2.4
         version: 2.2.4
@@ -208,7 +208,7 @@ importers:
         version: 1.95.0
       postgres:
         specifier: ^4.1.1
-        version: 4.1.1
+        version: 4.2.0
       tsdown:
         specifier: 0.23.7
         version: 0.23.7(typescript@7.1.0-dev.20261129.1)
@@ -1435,8 +1435,8 @@ packages:
     resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postgres@4.1.1:
-    resolution: {integrity: sha512-1kJDojqNZC+iTHHXh6eif0J98LUtyLAePe/qkW1GK35eh2JixlsAiIKq3FGI+xqI+SUGTNodzf7TScVeIIyUug==}
+  postgres@4.2.0:
+    resolution: {integrity: sha512-9/HKJPaDuY7bhg97y8aYcTaF9hNAXGu85Fo/TNGnPkVoTGZWLsJNcLmhjv291K4mxC4glRdsfsbV42986JbntQ==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -2214,9 +2214,9 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  drizzle-orm@1.0.0-rc.6(postgres@4.1.1):
+  drizzle-orm@1.0.0-rc.6(postgres@4.2.0):
     optionalDependencies:
-      postgres: 4.1.1
+      postgres: 4.2.0
 
   dts-resolver@3.0.0: {}
 
@@ -2465,7 +2465,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.4
 
-  postgres@4.1.1: {}
+  postgres@4.2.0: {}
 
   quansync@1.0.0: {}
 
