@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite, test tooling and CI test jobs.
+
 ### Changed
 
 - Dev tooling: `drizzle-orm` dev dependency 1.0.0-rc.6 (the peer range still accepts

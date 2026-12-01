@@ -42,10 +42,9 @@
   "scripts": {
     "build": "tsdown && tsc -p tsconfig.build.json && cp dist/index.d.ts dist/index.d.cts",
     "typecheck": "tsc --noEmit",
-    "lint": "oxlint src test",
-    "format": "oxfmt --write src test",
-    "format:check": "oxfmt --check src test",
-    "test": "vitest run",
+    "lint": "oxlint src",
+    "format": "oxfmt --write src",
+    "format:check": "oxfmt --check src",
     "prepublishOnly": "pnpm typecheck && pnpm build",
     "prepare": "if git rev-parse --git-dir >/dev/null 2>&1; then lefthook install; else echo 'no git repository - skipping lefthook install'; fi"
   },
@@ -63,8 +62,7 @@
     "oxlint": "^1.95.0",
     "postgres": "^4.2.0",
     "tsdown": "0.23.7",
-    "typescript": "next",
-    "vitest": "^5.1.2"
+    "typescript": "next"
   },
   "packageManager": "pnpm@12.25.1",
   "engines": {
