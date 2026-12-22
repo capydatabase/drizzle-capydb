@@ -58,10 +58,10 @@
     "@types/node": "^26.6.12",
     "drizzle-orm": "rc",
     "lefthook": "^2.3.2",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.97.0",
     "postgres": "^4.3.0",
-    "tsdown": "0.23.10",
+    "tsdown": "0.23.11",
     "typescript": "next"
   },
   "packageManager": "pnpm@12.29.0",
